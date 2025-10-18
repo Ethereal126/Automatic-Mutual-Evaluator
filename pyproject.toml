@@ -1,0 +1,27 @@
+[project]
+name = "automatic-mutual-evaluator"
+version = "0.1.0"
+description = "从题目与学生提交生成互评并输出 Word 文档（python-docx + Pygments + LangChain Ollama）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "LAI Haoxiang", email = "2453989@tongji.edu.cn" }]
+
+
+dependencies = [
+  "python-docx>=0.8.11",
+  "pygments>=2.14.0",
+  "langchain-ollama>=0.1.0",
+  "langchain-core>=0.2.0"
+]
+
+[project.optional-dependencies]
+dev = ["black", "flake8", "pytest"]
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[tool.setuptools]
+py-modules = ["main", "util"]
